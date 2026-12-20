@@ -33,7 +33,7 @@ class MainActivity : Activity() {
         ipInput = EditText(this).apply {
             hint = "Example: 192.168.1.25"
             textSize = 18f
-            singleLine = true
+            setSingleLine(true)
             setSelectAllOnFocus(true)
         }
         val start = Button(this).apply {
